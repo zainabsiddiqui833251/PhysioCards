@@ -1,0 +1,6 @@
+typer[all]
+pypdf
+google-genai
+python-dotenv
+rich
+orjson

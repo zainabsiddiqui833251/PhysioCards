@@ -1,0 +1,2 @@
+[console_scripts]
+physio-cards = physio_cards.main:app

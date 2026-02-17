@@ -1,0 +1,20 @@
+[project]
+name = "physio-cards"
+version = "0.1.0"
+description = "Autonomous Physiology Flashcard CLI with Spaced Repetition"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "typer[all]",
+    "pypdf",
+    "google-genai",
+    "python-dotenv",
+    "rich",
+    "orjson"
+]
+
+[project.scripts]
+physio-cards = "physio_cards.main:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]

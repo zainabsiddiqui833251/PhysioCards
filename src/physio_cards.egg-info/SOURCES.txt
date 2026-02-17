@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/physio_cards/__init__.py
+src/physio_cards/main.py
+src/physio_cards.egg-info/PKG-INFO
+src/physio_cards.egg-info/SOURCES.txt
+src/physio_cards.egg-info/dependency_links.txt
+src/physio_cards.egg-info/entry_points.txt
+src/physio_cards.egg-info/requires.txt
+src/physio_cards.egg-info/top_level.txt
